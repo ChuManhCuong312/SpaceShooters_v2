@@ -1,0 +1,106 @@
+# ================= UNITY CORE =================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# ================= ASSET STORE =================
+Assets/AssetStoreTools*
+
+# ================= ADDRESSABLE =================
+[Aa]ssets/AddressableAssetsData/*/*.bin*
+[Aa]ssets/AddressableAssetsData/*/*.json*
+[Aa]ssets/StreamingAssets/aa.meta
+Assets/**/aa/
+
+# ================= IDE CACHE =================
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# ================= UNITY META CACHE =================
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ================= CRASH REPORT =================
+sysinfo.txt
+
+# ================= BUILD OUTPUT =================
+*.apk
+*.aab
+*.ipa
+*.app
+*.dSYM
+*.exe
+*.x86
+*.x86_64
+*.data
+*.mem
+*.symbols.json
+
+# ================= OS FILE =================
+.DS_Store
+Thumbs.db
+
+# ================= BACKUP & TEMP =================
+*.bak
+*.tmp
+
+# ================= TMP EXAMPLES (REMOVE DEMO) =================
+Assets/TextMesh Pro/Examples & Extras/
+Assets/TextMesh Pro/Sprites/
+Assets/TextMesh Pro/Resources/
+
+Assets/Samples/
+Assets/Demo/
+Assets/Example/
+Assets/Examples/
+
+Assets/Cinemachine/Samples/
+Assets/PostProcessing/Samples/
+Assets/**/Samples~
+
+# ================= HEAVY ASSETS =================
+# Audio
+*.wav
+*.mp3
+*.ogg
+
+# Video
+*.mp4
+*.mov
+
+# Images (source)
+*.psd
+*.tga
+*.tiff
+
+# 3D source files
+*.fbx
+*.blend
+*.max
+*.mb
+
+# ================= LIGHTMAP & BAKE =================
+Assets/**/Lightmap*
+Assets/**/ReflectionProbe*
+Assets/**/TerrainData*
+
+# ================= RECORDER =================
+Assets/Recordings/
+
+# ================= SHADER CACHE =================
+Assets/**/ShaderCache/
